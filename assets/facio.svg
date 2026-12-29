@@ -1,0 +1,21 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_facio)">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="#F1F1F1"/>
+<g fill="none" transform="scale(2.34375)">
+<path fill="url(#facio_a)" d="M0 0h512v512H0z"/>
+<path d="M167.816 251.354H126.4v-31.503h41.416V177.04q0-38.369 14.821-57.149t50.958-18.78q6.091 0 12.79.404 6.7.404 14.415 2.423l-4.061 32.31q-5.278-2.019-10.151-2.827-4.872-.808-10.557-.808-10.15 0-16.241 3.029t-9.542 8.684q-3.451 5.653-4.467 13.53-1.015 7.875-1.015 17.972v44.023h43.447v31.503H204.36v159.935h-36.544z" fill="#fafafa"/>
+<rect x="302.4" y="94.711" width="83.2" height="83.2" rx="8" fill="#3fe1b6"/>
+<defs>
+<linearGradient id="facio_a" x1="256" y1="768" x2="768" y2="256" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1f252e"/>
+<stop offset="1" stop-color="#424d5c"/>
+</linearGradient>
+</defs>
+</g>
+</g>
+<defs>
+<clipPath id="clip_facio">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

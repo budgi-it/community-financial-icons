@@ -1,0 +1,58 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_losango)">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="#F1F1F1"/>
+<g transform="translate(-990.834 -2635.42)scale(13.37482)">
+<defs>
+<linearGradient id="losango_a" x1="118.934" y1="0" x2="142.344" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset=".063" stop-color="#01497f"/>
+<stop offset=".194" stop-color="#00497f"/>
+<stop offset=".343" stop-color="#014376"/>
+<stop offset=".493" stop-color="#01396b"/>
+<stop offset=".642" stop-color="#012d5d"/>
+<stop offset=".791" stop-color="#01214f"/>
+<stop offset=".903" stop-color="#011343"/>
+<stop offset=".978" stop-color="#000839"/>
+</linearGradient>
+<linearGradient id="losango_b" x1="95.535" y1="0" x2="118.945" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset=".03" stop-color="#720017"/>
+<stop offset=".189" stop-color="#7d011c"/>
+<stop offset=".34" stop-color="#8c0422"/>
+<stop offset=".491" stop-color="#9d0a29"/>
+<stop offset=".679" stop-color="#b71131"/>
+<stop offset=".83" stop-color="#cd1437"/>
+<stop offset=".943" stop-color="#de173c"/>
+</linearGradient>
+<linearGradient id="losango_c" x1="107.371" y1="0" x2="144.908" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset=".111" stop-color="#010b3d"/>
+<stop offset=".244" stop-color="#001a49"/>
+<stop offset=".355" stop-color="#012453"/>
+<stop offset=".488" stop-color="#013162"/>
+<stop offset=".621" stop-color="#013e71"/>
+<stop offset=".754" stop-color="#014a80"/>
+<stop offset=".865" stop-color="#005591"/>
+<stop offset=".942" stop-color="#0163a7"/>
+<stop offset=".987" stop-color="#016cb5"/>
+</linearGradient>
+<linearGradient id="losango_d" x1="92.977" y1="0" x2="130.36" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset=".011" stop-color="#a00526"/>
+<stop offset=".075" stop-color="#ac0a2b"/>
+<stop offset=".167" stop-color="#bc0f31"/>
+<stop offset=".281" stop-color="#cb1337"/>
+<stop offset=".418" stop-color="#d8153b"/>
+<stop offset=".555" stop-color="#de173d"/>
+<stop offset=".715" stop-color="#e2173e"/>
+<stop offset=".852" stop-color="#e3173e"/>
+</linearGradient>
+</defs>
+<path fill="url(#losango_a)" stroke="url(#losango_a)" stroke-width=".12" d="M125.322 217.76c-1.714.316-3.267 1.227-4.452 2.505-.518.557-1.936 2.348-1.936 2.348l15.658 19.293s4.469-5.374 5.896-7.23c1.344-1.753 1.855-4.077 1.451-6.262a7.95 7.95 0 0 0-3.59-5.288l-7.995-4.616c-1.171-.58-2.389-.88-3.626-.88a8 8 0 0 0-1.406.13"/>
+<path fill="url(#losango_b)" stroke="url(#losango_b)" stroke-width=".12" d="M97.391 249.131c-1.345 1.751-1.855 4.076-1.453 6.262.405 2.186 1.69 4.079 3.59 5.287l7.996 4.618c1.614.796 3.316 1.064 5.033.748 1.714-.313 3.268-1.228 4.452-2.505.519-.557 1.937-2.348 1.937-2.348l-15.66-19.293s-4.47 5.374-5.895 7.231"/>
+<path fill="url(#losango_c)" d="M141.892 228.414a8.06 8.06 0 0 1-1.671 6.557l-22.869 28.176a8.1 8.1 0 0 1-6.267 2.987 8.06 8.06 0 0 1-3.714-.923l6.872 3.968a9.39 9.39 0 0 0 9.394 0l16.574-9.569a9.39 9.39 0 0 0 4.697-8.134v-19.141a9.39 9.39 0 0 0-4.697-8.134l-1.855-1.072a8.04 8.04 0 0 1 3.536 5.285"/>
+<path fill="url(#losango_d)" d="m114.242 214.629-16.575 9.57a9.39 9.39 0 0 0-4.69 7.801v19.807a9.39 9.39 0 0 0 4.69 7.801l1.852 1.068a8.06 8.06 0 0 1-1.863-11.84l22.87-28.174a8.08 8.08 0 0 1 4.802-2.853 8.1 8.1 0 0 1 5.034.701l-6.725-3.881a9.39 9.39 0 0 0-9.395 0"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip_losango">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

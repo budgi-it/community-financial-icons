@@ -1,0 +1,38 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_modalmais)">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="#F5F7F9"/>
+<g fill="none" transform="translate(-144.876 -140.993)scale(2.89434)">
+<path d="M226.678 252.026v65.767l127.884-119.89v-65.875z" fill="url(#modalmais_a)"/>
+<path d="m226.678 317.684 81.005 49.271v-65.336l-81.005-49.594z" fill="url(#modalmais_b)"/>
+<path d="m160.15 277.795 60.438 36.334h6.089v-62.102L160.15 211.92z" fill="url(#modalmais_c)"/>
+<path d="M160.15 314.126v65.875l66.527-62.102v-65.874z" fill="url(#modalmais_d)"/>
+<defs>
+<linearGradient id="modalmais_a" x1="226.676" y1="224.884" x2="354.557" y2="224.884" gradientUnits="userSpaceOnUse">
+<stop stop-color="#006a69"/>
+<stop offset=".25" stop-color="#007f84"/>
+<stop offset=".574" stop-color="#0097a8"/>
+<stop offset=".835" stop-color="#00a8c1"/>
+<stop offset="1" stop-color="#00b1cd"/>
+</linearGradient>
+<linearGradient id="modalmais_b" x1="226.676" y1="309.454" x2="307.668" y2="309.454" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3f9e71"/>
+<stop offset="1" stop-color="#166e55"/>
+</linearGradient>
+<linearGradient id="modalmais_c" x1="160.15" y1="262.995" x2="226.676" y2="262.995" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8cad34"/>
+<stop offset=".717" stop-color="#63842a"/>
+<stop offset="1" stop-color="#547424"/>
+</linearGradient>
+<linearGradient id="modalmais_d" x1="160.15" y1="315.998" x2="226.676" y2="315.998" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2b9e8f"/>
+<stop offset="1" stop-color="#046666"/>
+</linearGradient>
+</defs>
+</g>
+</g>
+<defs>
+<clipPath id="clip_modalmais">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>
