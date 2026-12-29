@@ -1,4 +1,5 @@
-<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g transform="scale(20)">
 <circle cx="30" cy="30" r="30" fill="#51AF3E"/>
 <mask id="mask0_0_231" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="16" width="28" height="28">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M16 16.1057H43.6661V43.902H16V16.1057Z" fill="white"/>
@@ -31,4 +32,5 @@
 <path fill-rule="evenodd" clip-rule="evenodd" d="M20.8351 38.7443C20.6046 38.7508 20.5021 38.6233 20.4816 38.4083L20.4606 38.4283C20.5786 38.5408 20.6966 38.6538 20.8146 38.7668L20.8351 38.7443Z" fill="#BF4B37"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M20.6016 38.6403L20.6726 38.6728C20.6726 38.6728 20.6181 38.6263 20.6176 38.6268C20.6171 38.6273 20.6016 38.6403 20.6016 38.6403Z" fill="#BF4B37"/>
 <rect opacity="0.01" x="15" y="15" width="30" height="30" fill="#FF0000"/>
+</g>
 </svg>

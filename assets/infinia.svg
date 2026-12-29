@@ -1,0 +1,24 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_infinia)">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="#F1F1F1"/>
+<g transform="translate(168.834 75.864)scale(.89826)">
+<defs>
+<linearGradient id="infinia_b" x1="480" y1="390" x2="480" y2="765" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2ccfd7"/>
+<stop offset="1" stop-color="#00b7e5"/>
+</linearGradient>
+<linearGradient id="infinia_a" x1="480" y1="390" x2="480" y2="765" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00b7e5"/>
+<stop offset="1" stop-color="#2ccfd7"/>
+</linearGradient>
+</defs>
+<path fill="url(#infinia_a)" d="M836 889V278a92 92 0 0 0-138-79.67l-529.14 305.5a92 92 0 0 0 0 159.34L698 968.67A92 92 0 0 0 836 889"/>
+<path fill="url(#infinia_b)" d="M124 889V278a92 92 0 0 1 138-79.67l529.14 305.5a92 92 0 0 1 0 159.34L262 968.67A92 92 0 0 1 124 889"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip_infinia">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_stone_e_ton)">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="#F1F1F1"/>
+<g fill="none" transform="translate(-21.573 -21.572)scale(2.42802)">
+<path d="m255.998 361.059-93.581-93.574c-6.267-6.266-6.312-16.364-.196-22.721l-68.92-21.834c-3.095 15.312-4.102 31.391-2.644 47.921 7.123 81.102 73.383 145.703 154.641 150.812 45.941 2.886 88.155-12.953 119.79-40.573 1.428-1.247-.105-3.486-1.758-2.6-10.535 5.681-25.082 10.399-44.304 10.399-36.879 0-63.028-27.815-63.028-27.815zm0-271.059c-41.824 0-80.011 15.478-109.196 41.009-1.412 1.232.136 3.471 1.789 2.57 10.55-5.696 25.127-10.444 44.393-10.444 38.683 0 63.014 27.8 63.014 27.8l93.581 93.574c6.327 6.326 6.342 16.59.03 22.931l68.258 25.291c2.675-11.827 4.133-24.104 4.133-36.742C422 164.309 347.67 90 255.998 90" fill="#00d700"/>
+<path d="m162.221 244.764.111-.113 74.994-75.065s-24.3-27.751-62.934-27.751c-91.092 0-84.217 121.716-84.217 121.716" fill="url(#stone-e-ton_a)"/>
+<path d="m349.61 267.436-.111.114-75.001 75.054s24.3 27.75 62.934 27.75c91.091 0 84.217-121.716 84.217-121.716" fill="url(#stone-e-ton_b)"/>
+<defs>
+<linearGradient id="stone-e-ton_a" x1="206.273" y1="139.027" x2="121.941" y2="223.366" gradientUnits="userSpaceOnUse">
+<stop offset=".067" stop-color="#00d700" stop-opacity="0"/>
+<stop offset=".16" stop-color="#00d700" stop-opacity=".161"/>
+<stop offset=".378" stop-color="#00d700" stop-opacity=".517"/>
+<stop offset=".558" stop-color="#00d700" stop-opacity=".778"/>
+<stop offset=".692" stop-color="#00d700" stop-opacity=".939"/>
+<stop offset=".764" stop-color="#00d700"/>
+</linearGradient>
+<linearGradient id="stone-e-ton_b" x1="305.555" y1="373.167" x2="388.535" y2="290.181" gradientUnits="userSpaceOnUse">
+<stop offset=".049" stop-color="#00d700" stop-opacity="0"/>
+<stop offset=".144" stop-color="#00d700" stop-opacity=".161"/>
+<stop offset=".366" stop-color="#00d700" stop-opacity=".517"/>
+<stop offset=".551" stop-color="#00d700" stop-opacity=".778"/>
+<stop offset=".687" stop-color="#00d700" stop-opacity=".939"/>
+<stop offset=".761" stop-color="#00d700"/>
+</linearGradient>
+</defs>
+</g>
+</g>
+<defs>
+<clipPath id="clip_stone_e_ton">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>

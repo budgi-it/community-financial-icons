@@ -1,0 +1,11 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip_agora_investimentos)">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="#F1F1F1"/>
+<path fill="#01464d" d="M548.734 278.523 276.598 921.477h103.546L600 402.129l219.856 519.348h103.546L651.266 278.523z"/>
+</g>
+<defs>
+<clipPath id="clip_agora_investimentos">
+<path d="M600 1200C931.371 1200 1200 931.371 1200 600C1200 268.629 931.371 0 600 0C268.629 0 0 268.629 0 600C0 931.371 268.629 1200 600 1200Z" fill="white"/>
+</clipPath>
+</defs>
+</svg>
